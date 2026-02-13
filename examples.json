@@ -1,0 +1,71 @@
+{
+  "patients_exemples": [
+    {
+      "nom": "Patient A - Risque Faible",
+      "description": "Jeune adulte en bonne santé",
+      "parametres": {
+        "age": 25,
+        "heart_rate": 75,
+        "sleep_hours": 8.0,
+        "panic_freq": 1,
+        "duration": 10,
+        "caffeine": 1,
+        "exercise": 5,
+        "medication": 0
+      },
+      "risque_attendu": "Faible (<30%)"
+    },
+    {
+      "nom": "Patient B - Risque Modéré",
+      "description": "Adulte avec stress modéré",
+      "parametres": {
+        "age": 35,
+        "heart_rate": 110,
+        "sleep_hours": 6.0,
+        "panic_freq": 5,
+        "duration": 20,
+        "caffeine": 3,
+        "exercise": 2,
+        "medication": 0
+      },
+      "risque_attendu": "Modéré (30-70%)"
+    },
+    {
+      "nom": "Patient C - Risque Élevé",
+      "description": "Patient avec symptômes sévères",
+      "parametres": {
+        "age": 45,
+        "heart_rate": 140,
+        "sleep_hours": 4.0,
+        "panic_freq": 9,
+        "duration": 35,
+        "caffeine": 5,
+        "exercise": 0,
+        "medication": 1
+      },
+      "risque_attendu": "Élevé (>70%)"
+    },
+    {
+      "nom": "Patient D - Cas Clinique Réel",
+      "description": "Cas typique en consultation",
+      "parametres": {
+        "age": 38,
+        "heart_rate": 105,
+        "sleep_hours": 5.5,
+        "panic_freq": 6,
+        "duration": 25,
+        "caffeine": 4,
+        "exercise": 1,
+        "medication": 0
+      },
+      "risque_attendu": "Modéré à Élevé"
+    }
+  ],
+  "recommandations_generales": {
+    "heart_rate_eleve": "Surveiller la fréquence cardiaque, envisager des techniques de relaxation",
+    "sommeil_insuffisant": "Améliorer l'hygiène du sommeil, viser 7-9h par nuit",
+    "caffeine_excessive": "Réduire la consommation de caféine, surtout après 14h",
+    "exercice_insuffisant": "Augmenter l'activité physique à 3-5 fois par semaine",
+    "frequence_elevee": "Consultation spécialisée recommandée, suivi régulier nécessaire"
+  }
+}
